@@ -1,14 +1,17 @@
 # Risk-assessment
+<br>
 
 # AUDITING CLOUD ACTIVITY USING AWS CLOUDTRAIL
 ### Objective
 To audit and monitor cloud activity in AWS using AWS CloudTrail by viewing and analyzing recorded AWS events and identifying important audit information such as user identity, event name, event time, AWS service, region, and operation status.
 1. Requirements
-AWS Account 
-Web Browser 
-Internet Connection 
-Amazon S3 access 
-AWS CloudTrail 
+AWS Account,
+Web Browser,
+Internet Connection, 
+Amazon S3 access, 
+AWS CloudTrail.
+<br>
+<br>
 
 # PART A — ACCESS AWS CLOUDTRAIL
 ### Step 1: Login to AWS
@@ -17,6 +20,10 @@ To audit and monitor cloud activity in AWS using AWS CloudTrail by viewing and a
 3.In the AWS search bar, type CloudTrail. 
 4.Select AWS CloudTrail. 
 Screenshot 1: AWS CloudTrail dashboard.
+<br>
+<br>
+<img width="1917" height="910" alt="Screenshot 2026-12-02 093653" src="https://github.com/user-attachments/assets/7bfabcb3-421a-4066-a095-2df59553c936" />
+
 
 ### Step 2: Open Event History
 1.In the CloudTrail navigation menu, select Event history. 
@@ -30,6 +37,11 @@ The Event History page may display information such as:
 Resource type 
 Resource name 
 Screenshot 2: CloudTrail Event History.
+<br>
+<br>
+
+<img width="1917" height="907" alt="Screenshot 2026-12-02 094147" src="https://github.com/user-attachments/assets/ccadf35e-c1ee-445f-958a-8f91bb3b1bd3" />
+
 
 # PART B — ANALYZE A CLOUDTRAIL EVENT
 ### Step 3: Select an Event
@@ -37,31 +49,31 @@ Screenshot 2: CloudTrail Event History.
 2.Click the event to open its details. 
 3.Examine the event information and the event record/JSON. 
 For this experiment, a CreateBucket event can be used.
+<br>
+<br>
+<img width="1917" height="906" alt="Screenshot 2026-12-02 094544" src="https://github.com/user-attachments/assets/bc2f1b6a-f8ba-4f8c-a593-f7703f1f2ed5" />
+
+
 
 ### Step 4: Analyze the CreateBucket Event
 The CreateBucket event indicates that an Amazon S3 bucket creation operation occurred.
-Record the following information:
-Parameter	Observation
-Event Time	__________
-User Name	__________
-Event Name	CreateBucket
-Event Source	s3.amazonaws.com
-AWS Region	__________
-Read-only	__________
-Error Code	__________
-Activity	S3 bucket creation
+### Record the following information:
+### Parameter	Observation
+<br>
+<img width="472" height="636" alt="image" src="https://github.com/user-attachments/assets/5cfa045d-69c1-44f1-8085-aa503fbeeabf" />
 
+<br>
+<br>
 Meaning of Important Fields
-Field	Meaning
-Event Time	Time at which the activity occurred
-User Name	User/identity associated with the activity
-Event Name	AWS operation that was performed
-Event Source	AWS service that generated the event
-AWS Region	Region where the activity occurred
-Read-only	Indicates whether the event was only a read operation or involved a change
-Error Code	Indicates whether an error occurred
 
-### Screenshot 3: CreateBucket event details.
+### Field	Meaning
+
+<img width="695" height="322" alt="image" src="https://github.com/user-attachments/assets/1bd07c8c-691a-48b9-8e0a-29954cafb82c" />
+<br>
+
+Screenshot 3: CreateBucket event details.
+
+
 # PART C — IDENTIFY ANOTHER CLOUDTRAIL EVENT
 ### Step 5: Select Another Event
 1.Return to CloudTrail → Event history. 
@@ -72,30 +84,34 @@ For example, an event such as:
 AutomatedDefaultVpcCreation
 may be present.
 This event is associated with Amazon EC2.
+
+<br>
+<br>
+
+<img width="1917" height="907" alt="Screenshot 2026-12-02 095756" src="https://github.com/user-attachments/assets/62e5d879-c78b-4648-b421-ae52a31fdb6a" />
+<br>
+
 ### Step 6: Analyze the Second Event
 Record:
 Parameter	Observation
-Event Time	__________
-User Name	__________
-Event Name	AutomatedDefaultVpcCreation
-Event Source	ec2.amazonaws.com
-AWS Region	__________
-Read-only	__________
-Error Code	__________
-Activity	Automated default VPC creation
+<img width="547" height="577" alt="image" src="https://github.com/user-attachments/assets/bdb405fd-dd18-411f-8ae1-37730526ed2b" />
+
+
+<br>
 Screenshot 4: Second CloudTrail event details.
+
+<br>
+<br>
+
 # PART D — COMPARE THE EVENTS
 ### Step 7: Prepare the Audit Comparison
-Compare the two CloudTrail events.
-Parameter	Event 1	Event 2
-Event Time	__________	__________
-User Name	__________	__________
-Event Name	CreateBucket	AutomatedDefaultVpcCreation
-Event Source	s3.amazonaws.com	ec2.amazonaws.com
-AWS Region	__________	__________
-Read-only	__________	__________
-Error Code	__________	__________
-Activity	S3 bucket creation	Automated VPC creation
+### Compare the two CloudTrail events.
+<br>
+<img width="787" height="605" alt="image" src="https://github.com/user-attachments/assets/f3b9da10-d889-4a9f-8bb9-97a6df709c26" />
+
+
+<br>
+<br>
 
 # PART E — SECURITY AUDIT ANALYSIS
 ### Step 8: Identify Who, What, When and Where
@@ -110,11 +126,13 @@ WHERE?
 In which AWS Region did the activity occur?
 RESULT?
 Was the operation successful or did it generate an error?
-Step 9: Prepare the Final Audit Table
+<br>
+<br>
+
+### Step 9: Prepare the Final Audit Table
 Students should prepare a final table similar to the following:
-Event Time	User	Event Name	Service	Region	Read-only	Result	Activity
-__________	__________	CreateBucket	Amazon S3	__________	__________	__________	S3 bucket creation
-__________	__________	AutomatedDefaultVpcCreation	Amazon EC2	__________	__________	__________	Automated VPC creation
+<img width="1022" height="326" alt="image" src="https://github.com/user-attachments/assets/11e28104-ec5f-47e7-b5fe-a4396ac8ef7d" />
+
 
 # PART F — SCREENSHOTS TO SUBMIT
 Students should capture the following screenshots:
@@ -123,5 +141,8 @@ Students should capture the following screenshots:
 3.CreateBucket Event Details 
 4.Second CloudTrail Event Details 
 5.Final Audit/Observation Table
+<br>
+<br>
+
 # RESULT
 The cloud activities in AWS were successfully audited using AWS CloudTrail Event History. Different AWS events were examined based on event time, user identity, event name, event source, AWS Region, read-only status, and error status. The experiment demonstrated how AWS CloudTrail provides an audit trail for monitoring, accountability, and investigation of cloud activities.
